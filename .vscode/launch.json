@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RailwayTicketBooking",
+            "request": "launch",
+            "mainClass": "RailwayTicketBooking",
+            "projectName": "JavaProject_9831f0d2"
+        },
+        {
+            "type": "java",
             "name": "StudentPerformancePredictor",
             "request": "launch",
             "mainClass": "StudentPerformancePredictor",
