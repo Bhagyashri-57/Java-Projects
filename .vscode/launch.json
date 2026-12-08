@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "HospitalManagementSystem",
+            "request": "launch",
+            "mainClass": "HospitalManagementSystem",
+            "projectName": "JavaProject_9831f0d2"
+        },
+        {
+            "type": "java",
             "name": "TrafficSignalGUI",
             "request": "launch",
             "mainClass": "TrafficSignalGUI",
